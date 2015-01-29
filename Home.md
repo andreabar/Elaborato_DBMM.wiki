@@ -1,2 +1,1 @@
-Welcome to the Elaborato_DBMM wiki!
-AHAHAH
+welCOme to our Last Incredible prOject knowN as Elaborato_dbmm !
